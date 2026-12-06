@@ -81,7 +81,7 @@ const mimeTypes = {
 const IMAGE_RE = /\.(jpe?g|png|webp|avif|gif)$/i;
 
 /* ═══════════ Content: built from the environment on every request ═══════════ */
-const SOCIAL_TYPES = ['instagram', 'x', 'facebook', 'linkedin', 'behance', 'flickr', 'youtube', 'email'];
+const SOCIAL_TYPES = ['instagram', 'x', 'facebook', 'linkedin', 'behance', 'flickr', 'youtube', '500px', 'linktree', 'email'];
 
 function socialUrl(type, raw) {
   if (type === 'email') {

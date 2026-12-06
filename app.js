@@ -283,11 +283,13 @@
     behance: '<path d="M3 7h5a2.5 2.5 0 0 1 0 5H3zM3 12h5.5a2.5 2.5 0 0 1 0 5H3zM14.5 13.5h6.5a3.3 3.3 0 1 0-1 2.6M15.5 7.5h4"/>',
     flickr: '<circle cx="7" cy="12" r="3.5"/><circle cx="17" cy="12" r="3.5"/>',
     youtube: '<rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10 9.2v5.6l4.8-2.8z"/>',
+    '500px': '<path d="M5 4h7M5 4v7a4.5 4.5 0 1 0 1-2.8"/><circle cx="16.5" cy="14.5" r="4.5"/>',
+    linktree: '<path d="M12 21v-8M12 13L6 7M12 13l6-6M12 13H4M12 13h8M12 13V3"/>',
     email: '<rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/>',
     link: '<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>',
   };
   $('#socials').innerHTML = (C.socials || []).map(s => {
-    const label = s.type === 'x' ? 'X' : s.type[0].toUpperCase() + s.type.slice(1);
+    const label = s.type === 'x' ? 'X' : s.type === 'linktree' ? 'Links' : s.type[0].toUpperCase() + s.type.slice(1);
     const ext = s.type === 'email' ? '' : ' target="_blank" rel="noopener noreferrer"';
     return `<li><a href="${esc(s.url)}" aria-label="${esc(label)}"${ext}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">${ICONS[s.type] || ICONS.link}</svg></a></li>`;
   }).join('');

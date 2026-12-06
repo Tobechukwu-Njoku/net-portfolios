@@ -73,7 +73,7 @@ photos/
 | `ABOUT_CITY`, `ABOUT_COUNTRY` | *(empty)* | Shown as "City, Country" |
 | `ABOUT_LOCATION` | *(empty)* | Free-text location; replaces city + country |
 | `ABOUT_PHOTO` | first image in `about/` | Profile photo, as a path inside `/photos` |
-| `SOCIAL_INSTAGRAM`, `SOCIAL_X`, `SOCIAL_FACEBOOK`, `SOCIAL_LINKEDIN`, `SOCIAL_BEHANCE`, `SOCIAL_FLICKR`, `SOCIAL_YOUTUBE` | *(empty)* | Full `https://` URLs; each one set adds an icon |
+| `SOCIAL_INSTAGRAM`, `SOCIAL_X`, `SOCIAL_FACEBOOK`, `SOCIAL_LINKEDIN`, `SOCIAL_BEHANCE`, `SOCIAL_FLICKR`, `SOCIAL_YOUTUBE`, `SOCIAL_500PX`, `SOCIAL_LINKTREE` | *(empty)* | Full `https://` URLs; each one set adds an icon. `SOCIAL_LINKTREE` takes any link-in-bio page (Linktree, Beacons, Carrd…) |
 | `SOCIAL_EMAIL` | *(empty)* | An address shown as an email icon |
 | `GALLERIES` | `featured,fauna,people,landscape,urban,film` | Which galleries to show, in order |
 | `GALLERY_<ID>_TITLE` | per gallery | Rename a gallery, e.g. `GALLERY_FAUNA_TITLE=Wildlife` |
